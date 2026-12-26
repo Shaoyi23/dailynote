@@ -19,7 +19,7 @@ export function SiteFooter() {
     <footer className="flex items-end justify-between gap-5">
       <Link
         href="/"
-        aria-label={`${siteConfig.name} — home`}
+        aria-label={`${siteConfig.name} — 首页`}
         className="group -mb-1 inline-flex items-baseline gap-1.5 rounded-sm"
       >
         <span className="font-hand -rotate-2 text-[2.15rem] leading-[0.8] text-ink/70 transition-colors duration-200 group-hover:text-ink">
@@ -31,7 +31,7 @@ export function SiteFooter() {
         />
       </Link>
 
-      <nav aria-label="Social links">
+      <nav aria-label="社交链接">
         <ul className="flex items-center gap-1">
           {siteConfig.socials.map((social) => {
             const Icon = socialIcons[social.id];

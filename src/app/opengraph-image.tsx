@@ -19,37 +19,12 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           overflow: "hidden",
-          background: "#f7f3ea",
+          background: "#ffffff",
           color: "#2c2923",
           padding: "70px 82px",
           position: "relative",
         }}
       >
-        <div
-          style={{
-            position: "absolute",
-            top: -220,
-            right: -120,
-            width: 640,
-            height: 640,
-            borderRadius: 9999,
-            background: "rgba(236, 197, 166, 0.5)",
-            display: "flex",
-          }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            bottom: -300,
-            left: -160,
-            width: 700,
-            height: 700,
-            borderRadius: 9999,
-            background: "rgba(176, 200, 170, 0.5)",
-            display: "flex",
-          }}
-        />
-
         <div
           style={{
             display: "flex",
@@ -116,7 +91,7 @@ export default function OpenGraphImage() {
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
-            borderTop: "1px solid #ded5c6",
+            borderTop: "1px solid #e5e5e5",
             paddingTop: 24,
             fontSize: 22,
             color: "#786f62",

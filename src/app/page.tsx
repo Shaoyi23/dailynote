@@ -34,7 +34,8 @@ export default function Home() {
     <main
       id="main"
       tabIndex={-1}
-      className="relative flex min-h-svh items-center justify-center overflow-hidden px-6 py-11 outline-none sm:py-20"
+      lang="zh-CN"
+      className="relative flex min-h-svh items-center justify-center overflow-hidden px-6 py-10 outline-none sm:py-16"
     >
       <AmbientBackground />
 
@@ -46,119 +47,37 @@ export default function Home() {
           />
 
           <h1 className="sr-only">
-            {siteConfig.name} — {siteConfig.role}
+            {siteConfig.name} — {siteConfig.role}，常驻{siteConfig.location}
           </h1>
 
-          <RevealGroup className="flex flex-col gap-8 sm:gap-11">
+          <RevealGroup className="flex flex-col gap-7 sm:gap-9">
             <RevealItem>
               <Avatar />
             </RevealItem>
 
-            <div className="flex flex-col gap-5 sm:gap-7">
+            <div className="flex flex-col gap-4 sm:gap-5">
               <RevealItem>
                 <p className="text-body text-pretty text-ink">
-                  i’m{" "}
-                  <span className="name-highlight">{siteConfig.name}</span>, a
-                  design-minded developer based in {siteConfig.location}. i care
-                  about calm interfaces, fast software, and the small details
-                  that make a product feel human.
+                  我是{" "}
+                  <span className="name-highlight">{siteConfig.name}</span>，一名常驻{siteConfig.location}的{siteConfig.role}。喜欢安静克制的界面、快速的软件，以及让产品显得有人情味的小细节。
                 </p>
               </RevealItem>
 
               <RevealItem>
                 <p className="text-body text-pretty text-secondary">
-                  i spend most of my time with{" "}
-                  <PillLink
-                    href="https://www.typescriptlang.org/"
-                    icon={<TypeScriptMark />}
-                    label="TypeScript"
-                  >
-                    TypeScript
-                  </PillLink>,{" "}
-                  <PillLink
-                    href="https://react.dev/"
-                    icon={<ReactMark />}
-                    label="React"
-                  >
-                    React
-                  </PillLink>, and{" "}
-                  <PillLink
-                    href="https://www.figma.com/"
-                    icon={<FigmaMark />}
-                    label="Figma"
-                  >
-                    Figma
-                  </PillLink>{" "}
-                  — usually somewhere between design and engineering. i like
-                  working with small teams, turning fuzzy ideas into shipped
-                  products, and sweating the first five seconds.
+                  日常和 <PillLink href="https://www.typescriptlang.org/" icon={<TypeScriptMark />} label="TypeScript">TypeScript</PillLink>、<PillLink href="https://react.dev/" icon={<ReactMark />} label="React">React</PillLink> 还有 <PillLink href="https://www.figma.com/" icon={<FigmaMark />} label="Figma">Figma</PillLink> 打交道，常在设计和技术之间来回。喜欢在小团队里，把模糊的想法做成能上线的产品。
                 </p>
               </RevealItem>
 
               <RevealItem>
                 <p className="text-body text-pretty text-secondary">
-                  i’m curious about{" "}
-                  <TextLink
-                    href="https://www.inkandswitch.com/local-first/"
-                    tone="sage"
-                  >
-                    local-first software
-                  </TextLink>
-                  , ai-native tools, and the quiet parts of a product: motion,
-                  typography, empty states, error messages. i keep a small pile
-                  of{" "}
-                  <TextLink
-                    href="https://github.com/your-handle"
-                    tone="sky"
-                  >
-                    side projects
-                  </TextLink>{" "}
-                  and keep a{" "}
-                  <TextLink href="/ux-lab" tone="clay">
-                    lab of UX experiments
-                  </TextLink>{" "}
-                  — small interactions rebuilt to understand how they feel. i
-                  think the best interfaces are the ones you barely notice.
-                </p>
-              </RevealItem>
-
-              <RevealItem>
-                <p className="text-body text-pretty text-secondary">
-                  i also write{" "}
-                  <TextLink href="/blog" tone="plum">
-                    blog
-                  </TextLink>
-                  . short notes on interface details, the web, and whatever i’m
-                  learning.
-                </p>
-              </RevealItem>
-
-              <RevealItem>
-                <p className="text-body text-pretty text-secondary">
-                  away from the keyboard, i’m a formula 1 fan. i love how a lap
-                  becomes a story — a late brake, a kerb, one corner that
-                  changes a race. i keep a small{" "}
-                  <TextLink href="/track" tone="clay">
-                    track guide
-                  </TextLink>{" "}
-                  for the circuits i can’t stop thinking about.
-                </p>
-              </RevealItem>
-
-              <RevealItem>
-                <p className="text-body text-pretty text-secondary">
-                  i’m always up for a conversation about a good idea. if you’d
-                  like to build something together,{" "}
-                  <TextLink href={`mailto:${siteConfig.email}`} tone="clay">
-                    say hello
-                  </TextLink>
-                  .
+                  平时写<TextLink href="/blog" tone="plum">博客</TextLink>，也做<TextLink href="/ux-lab" tone="clay">UX 小实验</TextLink>，还整理了一份<TextLink href="/track" tone="sky">赛道指南</TextLink>。想一起做点什么，欢迎<TextLink href={`mailto:${siteConfig.email}`} tone="clay">写信</TextLink>。
                 </p>
               </RevealItem>
             </div>
 
             <RevealItem>
-              <div className="flex flex-col gap-7">
+              <div className="flex flex-col gap-6">
                 <hr className="border-0 border-t border-line" />
                 <SiteFooter />
               </div>

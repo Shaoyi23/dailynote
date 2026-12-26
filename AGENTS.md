@@ -57,6 +57,18 @@ without permission.
 - Do not add a CMS, admin panel, or database unless explicitly requested. The
   current file-based content model is intentional.
 
+## React conventions
+
+- Read `.agents/skills/no-use-effect/SKILL.md` before writing or reviewing React
+  code. Never call `useEffect` directly: derive state inline, do work in event
+  handlers, and use `useMountEffect` (`@/lib/use-mount-effect`) only for one-time
+  external sync on mount.
+- `eslint.config.mjs` fails `npm run lint` on a bare `useEffect`. The only
+  reviewed exception is `src/components/lab-demos.tsx` (reset timer + rAF hold
+  loop); do not treat it as a template.
+- If an effect is truly unavoidable, wrap it in a named hook beside
+  `use-mount-effect.ts` and say why in the commit message.
+
 ## Design rules
 
 - Keep the existing warm paper background, carbon/racing red/high-vis track

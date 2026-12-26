@@ -7,13 +7,13 @@
  */
 export const siteConfig = {
   name: "Lando",
-  role: "Design-minded developer",
-  location: "Shanghai",
+  role: "设计型开发者",
+  location: "上海",
   email: "hello@yourdomain.com",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yourdomain.com",
   description:
-    "Lando is a design-minded developer based in Shanghai, building calm interfaces and thoughtful software.",
-  availability: "available for select projects",
+    "Lando 是一名常驻上海的设计型开发者，专注于克制好用的界面与有想法的软件。",
+  availability: "可接洽新项目",
   socials: [
     {
       id: "github",
@@ -32,7 +32,7 @@ export const siteConfig = {
     },
     {
       id: "email",
-      label: "Email",
+      label: "邮箱",
       href: "mailto:hello@yourdomain.com",
     },
   ],

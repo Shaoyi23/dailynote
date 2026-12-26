@@ -29,7 +29,7 @@
 }
 
 :root {
-  --canvas: #f7f3ea;
+  --canvas: #ffffff;
   --ink: #2c2923;
   --secondary: #625c51;
   --muted: #786f62;
@@ -133,33 +133,6 @@
 }
 
 @layer components {
-  .ambient-wash {
-    background:
-      radial-gradient(
-        46rem 34rem at 12% -4%,
-        rgba(176, 200, 170, 0.46),
-        transparent 66%
-      ),
-      radial-gradient(
-        42rem 32rem at 100% 16%,
-        rgba(236, 197, 166, 0.44),
-        transparent 65%
-      ),
-      radial-gradient(
-        46rem 34rem at 48% 112%,
-        rgba(199, 188, 222, 0.38),
-        transparent 67%
-      ),
-      linear-gradient(180deg, #fbf9f3 0%, #f7f3ea 52%, #f5f0e5 100%);
-  }
-
-  .grain {
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
-    background-size: 180px 180px;
-    mix-blend-mode: multiply;
-    opacity: 0.045;
-  }
-
   .track-surface {
     background-color: var(--carbon);
     background-image: radial-gradient(

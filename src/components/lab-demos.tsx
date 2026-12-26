@@ -1,5 +1,7 @@
 "use client";
 
+/* eslint-disable no-restricted-syntax -- two reviewed effects keep this file alive: the 1.2s "published" reset timer and the hold-to-confirm rAF loop. See .agents/skills/no-use-effect/SKILL.md; do not copy this pattern for ordinary state syncing. */
+
 import {
   useEffect,
   useRef,
